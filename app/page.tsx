@@ -14,6 +14,7 @@ import {
   BarChart3,
   ExternalLink,
   X,
+  Github,
 } from "lucide-react";
 import { toast } from "sonner";
 import { XLogo } from "@phosphor-icons/react";
@@ -139,6 +140,21 @@ export default function Home() {
                   <XLogo className="h-4 w-4" />
                   @Aghyadev
                   <ExternalLink className="h-3 w-3" />
+                </a>
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                asChild
+                className="hidden sm:flex"
+              >
+                <a
+                  href="https://github.com/aghyad97/nikitabier"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2"
+                >
+                  <Github className="h-4 w-4" />
                 </a>
               </Button>
               <ThemeSwitcher />
